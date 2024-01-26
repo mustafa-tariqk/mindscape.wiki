@@ -1,7 +1,7 @@
-# [Final Presentation and Demonstration]()
+To install/setup the system from scratch, go to [[Installation Guide|Installation]]
 
-This is the demonstration of the completed project. The customer should have attended this demo and the software was formally delivered.
+For all things related to how to use the system through the front end, go to the [[Manual|Manual]]
 
-# Final project documentation
+For troubleshooting common issues and implementing solutions, refer to the [[Known Limitations and Workarounds|Limitations]] 
 
-Includes user manual, installation guide, maintenance suggestions, known limitations and workarounds.
+For a system that is already up and running that you want to make changes to, go to [[Maintenance Suggestions|Maintenance]]
