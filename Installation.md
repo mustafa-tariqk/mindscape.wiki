@@ -7,7 +7,8 @@
 
 # Make update to either container (Development)
 1. Kill any specific container with `docker kill client` or `docker kill server`. This allows for updating the code.
-2. Reload either container after update with `docker build ./client` or `docker build ./server`
+2. Rebuild either container after update with `docker build ./client` or `docker build ./server`.
+3. Run the updated container with either `docker run client` or `docker run server`.
 
 # Set up server from scratch
 
