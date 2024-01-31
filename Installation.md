@@ -12,6 +12,7 @@ Set up Deployment environment
 2. Upload a .env file to root.
 3. Go to root. Run `docker compose up --build -d`. The `-d` flag runs it on headless mode, which disables logging into console. The `--build` flag is unnecessary unless anything was updated in the code.
 4. Client and Server will be available on http://localhost:3000 and http://localhost:8080, respectively.
+5. Kill all docker containers with `docker kill $(docker ps -qa)` if on headless mode. Otherwise go to the console and ctrl+c as usual.
 
 
 
