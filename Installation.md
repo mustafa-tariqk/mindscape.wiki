@@ -14,5 +14,8 @@ Set up Deployment environment
 4. Client and Server will be available on http://localhost:3000 and http://localhost:8080, respectively.
 5. Kill all docker containers with `docker kill $(docker ps -qa)` if on headless mode. Otherwise go to the console and ctrl+c as usual.
 
+Make update to either container (Development)
+1. Kill any specific container with `docker kill client` or `docker kill server`. This allows for updating the code.
+2. Reload either container after update with `docker build ./client` or `docker build ./server`
 
 
