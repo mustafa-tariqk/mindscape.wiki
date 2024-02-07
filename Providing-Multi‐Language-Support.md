@@ -5,4 +5,4 @@ As the project currently stands, only 1 language is supported (English). However
 
 # Requirements
 - A csv file containing word frequency in a format similar to [this English Word frequency dataset](https://www.kaggle.com/datasets/rtatman/english-word-frequency/). Place this file in `server/data/`
-- Seed the language and the word frequency in models.create_app(). 
+- Seed the language and the word frequency in `models.create_app()`. 
