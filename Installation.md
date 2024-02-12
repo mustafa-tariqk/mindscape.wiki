@@ -1,3 +1,5 @@
+Main Author: [Khoa Nguyen](https://github.com/BasicallyOk)
+
 # Set up Deployment environment
 1. Get docker. Make sure `docker compose` is available. Easiest method is install the Docker Desktop app if you are on Mac/Windows. `sudo apt install docker` should be sufficient on Linux.
 2. Upload a .env file to root.
