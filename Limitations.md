@@ -1,1 +1,1 @@
-limitations and workarounds
+Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
