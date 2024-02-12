@@ -1,3 +1,5 @@
+Main Author: [Mustafa Tariq](http://github.com/mustafa-tariqk)
+
 # Multi Language Support
 
 ## Current Infrastructure
