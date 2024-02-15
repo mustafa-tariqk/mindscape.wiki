@@ -12,6 +12,6 @@ As the project currently stands, only 1 language is supported (English). However
 - Seed the language and the word frequency in `models.create_app()`. Ensure the language name used is consistent with the output of `nltk.corpus.stopwords.fileids()` and `nltk.corpus.punkt.fileids()`, which provides the stop words library and the tokenizer, respectively.
 
 ## For Languages not Supported by NLTK
-If such rare case occurs, you need to wrap the the NLTK tokenizer and stop words library within 2 different functions, where you can check if the language is supported by NLTK or not. If not, custom stop words and tokenizers can be implemented there.
+If such a rare case occurs, you need to wrap the the NLTK tokenizer and stop words library within 2 different functions, where you can check if the language is supported by NLTK or not. If not, custom stop words and tokenizers can be implemented there.
 
 Potentially, one can also provide these in a format NLTK supports in its data folder.
