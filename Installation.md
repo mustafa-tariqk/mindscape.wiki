@@ -1,4 +1,9 @@
-Main Author: [Khoa Nguyen](https://github.com/BasicallyOk)
+Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](https://github.com/mustafa-tariqk)
+
+# Prerequisites:
+1. [OpenAI Account](https://platform.openai.com): Make sure to make an API key and store securely.
+2. [Digital Ocean Account](https://cloud.digitalocean.com)
+3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/)
 
 # Set up Deployment environment
 1. Get docker. Make sure `docker compose` is available. Easiest method is install the Docker Desktop app if you are on Mac/Windows. `sudo apt install docker` should be sufficient on Linux.
