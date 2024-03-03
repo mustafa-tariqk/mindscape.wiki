@@ -4,6 +4,18 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 1. [OpenAI Account](https://platform.openai.com): Make sure to make an API key and store securely.
 2. [Digital Ocean Account](https://cloud.digitalocean.com)
 3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/)
+4. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
+```
+CLIENT_PORT=0
+SERVER_PORT=0
+SERVER_URL=""
+GOOGLE_CLIENT_ID=""
+GOOGLE_CLIENT_SECRET=""
+FLASK_SECRET_KEY=""
+OAUTHLIB_INSECURE_TRANSPORT=0
+OPENAI_API_KEY=""
+# Org key if applicable
+```
 
 # Set up Deployment environment
 The program must run in this test for deployment to work. Always make sure this is the final step in the PR.
