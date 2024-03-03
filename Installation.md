@@ -31,10 +31,18 @@ The program must run in this test for deployment to work. Always make sure this 
 3. Run the updated container with either `docker run client` or `docker run server`.
 
 # Set up server from scratch
+1. Navigate to `/server`
+2. `pip install -r requirements.txt`
+3. Upload a .env file to the server directory.
+4. run `flask run --host=0.0.0.0 -p 8080` in the server directory. The host option is absolutely necessary depending on computer.
+5. Peep the sqlite db to ensure things are happening properly
 
-1. `pip install -r requirements.txt`
-2. Upload a .env file to the server directory.
-3. run `flask run --host=0.0.0.0 -p 8080` in the server directory. The host option is absolutely necessary depending on computer.
-4. Peep the sqlite db to ensure things are happening properly
+# Set up client from scratch
+
+1. Navigate to `/client`
+2. `npm install`
+3. `npm run build`
+4. `npm run start`
+4. You can now find website at whatever link the terminal tells you.
 
 
