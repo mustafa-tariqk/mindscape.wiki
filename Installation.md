@@ -6,6 +6,7 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/)
 
 # Set up Deployment environment
+The program must run in this test for deployment to work. Always make sure this is the final step in the PR.
 1. Get docker. Make sure `docker compose` is available. Easiest method is install the Docker Desktop app if you are on Mac/Windows. `sudo apt install docker` should be sufficient on Linux.
 2. Upload a .env file to root.
 3. Go to root. Run `docker compose up --build -d`. The `-d` flag runs it on headless mode, which disables logging into console. The `--build` flag is unnecessary unless anything was updated in the code.
@@ -21,9 +22,7 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 
 1. `pip install -r requirements.txt`
 2. Upload a .env file to the server directory.
-3. run `flask run -p 8080` in the server directory
-4. wait for it to install phi2 (the huggingface model)
-5. To make api calls, navigate to the route with your browser. Make sure to go to the root `/` first to make an account/login with the neuma mindscape credentails in the Discord.
-6. Peep the sqlite db to ensure things are happening properly
+3. run `flask run --host=0.0.0.0 -p 8080` in the server directory. The host option is absolutely necessary depending on computer.
+4. Peep the sqlite db to ensure things are happening properly
 
 
