@@ -25,5 +25,4 @@ More categories can be added at your command, however, the current process can b
 1. Modifying the schema as instructed in `server/ai.py/handle_submission()`
 2. Modifying the Chats_Categories database model accordingly in `server/models.py`
 3. Modify the process of writing to the database. (TBA, yet to be implemented)
-4. Re-seed the database (will delete existing submissions made using this app)./
-The front end is designed to handle dynamic numbers of categories so it should not be an issue. 
+4. Re-seed the database (will delete existing submissions made using this app).
