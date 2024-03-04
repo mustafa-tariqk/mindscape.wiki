@@ -15,3 +15,15 @@ As the project currently stands, only 1 language is supported (English). However
 If such a rare case occurs, you need to wrap the the NLTK tokenizer and stop words library within 2 different functions, where you can check if the language is supported by NLTK or not. If not, custom stop words and tokenizers can be implemented there.
 
 Potentially, one can also provide these in a format NLTK supports in its data folder.
+
+# Chat Categorization
+## Metrics
+All categories will use SI units. That is, weight will be in kg, and height will be in cm (instead of the standard m)
+
+## Customizing Categories
+More categories can be added at your command, however, the current process can be complicated and destructive (streamlining it is part of our backlog). Therefore, special consideration has to be made before this can be done (preferably it is done before it is shipped). The steps required are:
+1. Modifying the schema as instructed in `server/ai.py/handle_submission()`
+2. Modifying the Chats_Categories database model accordingly in `server/models.py`
+3. Modify the process of writing to the database. (TBA, yet to be implemented)
+4. Re-seed the database (will delete existing submissions made using this app).
+The front end is designed to handle dynamic numbers of categories so it should not be an issue. 
