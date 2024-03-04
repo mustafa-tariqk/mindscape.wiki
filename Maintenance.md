@@ -1,7 +1,8 @@
 Main Author: [Mustafa Tariq](http://github.com/mustafa-tariqk), [Khoa Nguyen](https://github.com/BasicallyOk)
 
+# Seeding the Database
+As changes to the database are made, in order to keep the app running, you must re-seed the database to apply those changes. Currently, seeding the database is destructive and will remove any submission made using the app. All you need to do is run the app after deleting the `.db` file in `server/instances/`
 # Multi Language Support
-
 ## Current Infrastructure
 As the project currently stands, only 1 language is supported (English). However, we have put some thoughts into designing the backend so that multi-language support could be implemented easily in the future:
 - The Chat functionalities will work with multiple language out of the box, given that the model being used supports it.
