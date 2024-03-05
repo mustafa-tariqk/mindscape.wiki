@@ -10,9 +10,9 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 7. [Get a DNS](https://www.duckdns.org) (Getting a domain gives you this and step below)
 8. Get ssl certificate with `sudo certbot certonly --standalone -d <your-domain-name>` 
 9. Go into GCP `API & Services -> Credentials` and allow authorized Javascript origins to localhost:8080/3000/your url and authorized redirect URIs to your-url/login/google/authorized + your-url/login + all the Javascript origins appended with /login/google/authorized and /login
-9. Clone the repo on github, copy the .pem files made with step 9 into the server directory.
-10. [Install docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
-11. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
+10. Clone the repo on github, copy the .pem files made with step 9 into the server directory.
+11. [Install docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+12. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
 ```
 CLIENT_PORT=0
 SERVER_PORT=0
