@@ -3,14 +3,16 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 # Prerequisites:
 1. [OpenAI Account](https://platform.openai.com): Make sure to make an API key and store securely.
 2. [Digital Ocean Account](https://cloud.digitalocean.com)
-3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/), choose a password vs an ssh key
-4. SSH into droplet (click console button to launch terminal session)
-4. [Create GitHub Deployment Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)
-5. [Get a DNS](https://www.duckdns.org) (Getting a domain gives you this and step below)
-6. Get ssl certificate with `sudo certbot certonly --standalone -d <your-domain-name>` 
-7. Clone the repo on github, copy the .pem files made into the server directory.
-8. [Install docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
-8. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
+3. [GCP Account](https://developers.google.com/identity/sign-in/web/sign-in) save credentials, allows you to use sign in with Google.
+4. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/), choose a password vs an ssh key
+5. SSH into droplet (click console button to launch terminal session)
+6. [Create GitHub Deployment Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)
+7. [Get a DNS](https://www.duckdns.org) (Getting a domain gives you this and step below)
+8. Get ssl certificate with `sudo certbot certonly --standalone -d <your-domain-name>` 
+9. Go into GCP `API & Services -> Credentials` and allow authorized Javascript origins to localhost:8080/3000/your url and authorized redirect URIs to your-url/login/google/authorized + your-url/login + all the Javascript origins appended with /login/google/authorized and /login
+9. Clone the repo on github, copy the .pem files made with step 9 into the server directory.
+10. [Install docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+11. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
 ```
 CLIENT_PORT=0
 SERVER_PORT=0
