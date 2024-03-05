@@ -1,5 +1,13 @@
 Main Author: [Mustafa Tariq](http://github.com/mustafa-tariqk), [Khoa Nguyen](https://github.com/BasicallyOk)
 
+# Production
+## Down
+There can be many reasons for this. If this ever happens your best bet will be to ssh into the Virtual Machine and start investigating. Are all the docker containers running? Sometimes a simple restart with `docker compose up --build -d` may fix everything. Examine the last PR made into main, consider rolling back to see if new changes introduced any bugs prod side.
+
+## Slow
+Along with advice from prod being down, you can provision more resources to the Virtual Machine, do this if you see % utilization being high in the dashboards. If you're using duckDNS, know routing is slow due to the fact that it's a free service. Using a "real domain" is far better.
+
+
 # Seeding the Database
 As changes to the database are made, in order to keep the app running, you must re-seed the database to apply those changes. Currently, seeding the database is destructive and will remove any submission made using the app. All you need to do is run the app after deleting the `.db` file in `server/instances/`
 # Multi Language Support
