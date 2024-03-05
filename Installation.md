@@ -3,8 +3,14 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 # Prerequisites:
 1. [OpenAI Account](https://platform.openai.com): Make sure to make an API key and store securely.
 2. [Digital Ocean Account](https://cloud.digitalocean.com)
-3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/)
-4. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
+3. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/), choose a password vs an ssh key
+4. SSH into droplet (click console button to launch terminal session)
+4. [Create GitHub Deployment Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)
+5. [Get a DNS](https://www.duckdns.org) (Getting a domain gives you this and step below)
+6. Get ssl certificate with `sudo certbot certonly --standalone -d <your-domain-name>` 
+7. Clone the repo on github, copy the .pem files made into the server directory.
+8. [Install docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+8. Place a .env file in project root (not client or server) with this format (note that "" is a stand-in for strings and 0 is stand-in for numbers):
 ```
 CLIENT_PORT=0
 SERVER_PORT=0
@@ -16,6 +22,7 @@ OAUTHLIB_INSECURE_TRANSPORT=0
 OPENAI_API_KEY=""
 # Org key if applicable
 ```
+9. Inside root, run `docker compose up --build -d`, then leave the session.
 
 # Set up Deployment environment
 The program must run in this test for deployment to work. Always make sure this is the final step in the PR.
