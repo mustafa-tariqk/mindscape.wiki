@@ -7,6 +7,23 @@ There can be many reasons for this. If this ever happens your best bet will be t
 ## Slow
 Along with advice from prod being down, you can provision more resources to the Virtual Machine, do this if you see % utilization being high in the dashboards. If you're using duckDNS, know routing is slow due to the fact that it's a free service. Using a "real domain" is far better.
 
+## Expensive
+If limits are set this should never be the case. The VM has a fixed cost, getting a domain will have a fixed cost, and if you set a limit to your OPENAI account, that'll have a fixed cost as well. To spend less on the VM, you can downgrade it. You may also migrate to a different service, our code is cloud agnostic.
+
+Simply follow the installation steps on a different server. Make sure to copy the sqlite database over. There are multiple ways to do this, but I like creating a simple webserver with `python3 -m http.server -b 127.0.0.1 8080`, and using a `wget` command to download the file.
+
+
+# Features
+
+## Removal
+I recommend removing all frontend calls to whatever backend feature first. This is less work, and it's easier to go back to adding it if you feel there's a mistake. After the frontend calls to the feature have been gone a while. Rip out the backend API calls for it as well.
+
+## Addition
+The opposite is true for addition in my opinion. Getting started on backend first will allow more testing before it is able to be looked at by any customers of the platform. After that's done work on styling it and making it look nice on frontend.
+
+## Change
+Test the change thoroughly on a dev machine before thinking about sending it to prod. Depending on the change you'll have to both edit the frontend and backend code otherwise one or the other may not work. After thorough testing, send a PR to main and have a team member review.
+
 
 # Seeding the Database
 As changes to the database are made, in order to keep the app running, you must re-seed the database to apply those changes. Currently, seeding the database is destructive and will remove any submission made using the app. All you need to do is run the app after deleting the `.db` file in `server/instances/`
