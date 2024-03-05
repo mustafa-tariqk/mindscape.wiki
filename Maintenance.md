@@ -1,5 +1,14 @@
 Main Author: [Mustafa Tariq](http://github.com/mustafa-tariqk), [Khoa Nguyen](https://github.com/BasicallyOk)
 
+# Ground rules
+Do more work now to save yourself from doing more work later. Especially if that means that production is down and you don't know what went wrong. For a more extensive list look at the PR template.
+
+## Do NOT push to main
+Pushes to main go right to deployment, and offer no protections if broken code is sent. Always make a pull request in accordance to the PR template and work with a team member to review your code.
+
+## Make new tests, ensure all pass
+Don't merge a PR unless you see that all tests are passing. If you don't make tests, you risk not knowing what the issue is. If tests aren't passing you're willingly sending code that will crash production.
+
 # Production
 ## Down
 There can be many reasons for this. If this ever happens your best bet will be to ssh into the Virtual Machine and start investigating. Are all the docker containers running? Sometimes a simple restart with `docker compose up --build -d` may fix everything. Examine the last PR made into main, consider rolling back to see if new changes introduced any bugs prod side.
