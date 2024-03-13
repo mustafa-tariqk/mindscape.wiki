@@ -16,6 +16,8 @@ Technical details:
 4. Data modeling to support the creation of a text-generative model through OpenAI
 
 
+# README
+
 To install/setup the system from scratch, go to the [[Installation Guide|Installation]]
 
 For all things related to how to use the system through the front end, go to the [[Manual|Manual]]
