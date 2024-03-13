@@ -14,3 +14,14 @@ Technical details:
 2. Automated data organization (labeling/classifying) and storage
 3. Data visualization of keywords, trends, and categories of subjective experiences
 4. Data modeling to support the creation of a text-generative model through OpenAI
+
+
+To install/setup the system from scratch, go to the [[Installation Guide|Installation]]
+
+For all things related to how to use the system through the front end, go to the [[Manual|Manual]]
+
+For troubleshooting common issues and implementing solutions, refer to the [[Known Limitations and Workarounds|Limitations]]
+
+For a system that is already up and running that you want to make changes to, go to [[Maintenance Suggestions|Maintenance]]
+
+For API documentation, navigate to `server/docs` and open the html files in your web browser of choice.
