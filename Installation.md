@@ -4,7 +4,7 @@ Main Author: [Khoa Nguyen](https://github.com/BasicallyOk), [Mustafa Tariq](http
 1. [OpenAI Account](https://platform.openai.com): Make sure to make an API key and store securely.
 2. [Digital Ocean Account](https://cloud.digitalocean.com)
 3. [GCP Account](https://developers.google.com/identity/sign-in/web/sign-in) save credentials, allows you to use sign in with Google.
-4. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/), choose a password vs an ssh key
+4. [Create a droplet in control panel](https://docs.digitalocean.com/products/droplets/how-to/create/), choose a password vs an ssh key. Store the IP address + password as github repo secrets as `HOST` and `PASSWORD` respectively.
 5. SSH into droplet (click console button to launch terminal session), run `sudo ufw allow 80 443`, this exposes the ports
 6. [Create GitHub Deployment Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)
 7. [Get a DNS](https://www.duckdns.org) (Getting a domain gives you this and step below)
