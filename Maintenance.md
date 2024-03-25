@@ -1,4 +1,4 @@
-# **Mindscape Maintainance Guide**
+# **Mindscape Maintenance Guide**
 
 **Authors:** [Mustafa Tariq](http://github.com/mustafa-tariqk), [Khoa Nguyen](https://github.com/BasicallyOk)
 
