@@ -55,16 +55,26 @@
     * Leverage Google User IDs for authentication.
     * Restrict requests based on chat type for privacy.
 
+## **Architecture Details**
+The project follow the client-server architecture with hierarchical components.
+### Server Architecture
+The server architecture follows the following component hierarchy, where a component can only interface with a component below it:
+* Low level components : **controller.utils.ai** (interfaces and provides an abstraction layer with the LLM). **controller.utils.database** (interfaces and provides an abstraction layer with the SQL database). **controller.utils.vstore** (interfaces and provides an abstraction layer with the langchain vectorstore). **models** (defines and provides SQL functionalities, partly abstracted by **controller.utils.database**).
+* Controllers: **controller.analytics** provides analytics functionalities.
+* API: **app** defines functionalities offered by the API layer that offers communications with the client.
+
 ## **Database Seeding**
 
 * Adapt to database changes by deleting `.db` in `server/instances/` and restarting the application (note: this currently erases existing data).
 
+* **Erowid Seeding:** Data from Erowid can be scraped using the provided [script](https://github.com/mustafa-tariqk/mindscape/blob/main/server/erowid.ipynb). Change the id range (low inclusive, high exclusive) to extract the amount that you want. **Note** this will get you blacklisted from the website, but the script should still work (untested). For a set of cleaned extracted data from roughly 200 Erowid submissions, please contact the team. Having the correct json files in `server/data/erowid` and deleting the `.db` in `server/instances/` will trigger the seeding process including Erowid.
+
 ## **Multi-Language Support**
 
-* **Infrastructure:** Supports multiple languages with appropriate models and word frequency data.
+* **Infrastructure:** Supports multiple languages with appropriate models and word frequency data. 
 * **Requirements:**
    * Word frequency CSV (see example: [https://www.kaggle.com/datasets/rtatman/english-word-frequency/](https://www.kaggle.com/datasets/rtatman/english-word-frequency/))
-   * Seed language and dataset in `models.create_app()`. Ensure alignment with NLTK libraries.
+   * Seed language and dataset in `models.create_app()`. Use the language name format used by NLTK as the id (simply lowercase language names like 'english' or 'dutch'). Ensure the language used is supported by NLTK's tokenizer and stopwords corpus (most common languages would be supported automatically).
 * **NLTK Gaps:** Implement custom tokenizers and stop word lists as needed.
 
 ## **Chat Categorization**
@@ -76,3 +86,10 @@
 2. Modifying the Chats_Categories database model accordingly in `server/models.py`
 3. Modify the process of writing to the database. (TBA, yet to be implemented)
 4. Re-seed the database (will delete existing submissions made using this app).
+
+## **Experience Clustering**
+* **Infrastructure:** New messages are assign a classification based on similar submissions. Substance information is not taken into account for research purposes, although such an information is still stored alongside the classification. If a new submission does not fit known clusters, a new clusters will be created.
+* **Method:** Restarting the server will automatically trigger the clustering process. This is recommended every now and then to ensure that the clusters are up to date with new data.
+* **Customization:** 
+1. Modifying the k value as instructed in `server/app.py`
+1. Modifying the number of clusters
