@@ -53,7 +53,7 @@
 * **Security Enhancements:**
     * Use UUIDs for database IDs.
     * Leverage Google User IDs for authentication.
-    * Restrict requests based on chat type for privacy.
+    * Currently if a user gets access to another users chat id they can access it. While this is really hard to guess, restricting chat endpoints for each user by checking emails seems like a good idea here.
 
 ## **Architecture Details**
 The project follow the client-server architecture with hierarchical components.
