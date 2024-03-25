@@ -28,7 +28,7 @@ OPENAI_API_KEY=""
 
 # Set up Deployment environment
 The program must run in this test for deployment to work. Always make sure this is the final step in the PR.
-1. Get docker. Make sure `docker compose` is available. Easiest method is install the Docker Desktop app if you are on Mac/Windows. `sudo apt install docker` should be sufficient on Linux.
+1. Get docker. Make sure `docker compose` is available. Easiest method is install the Docker Desktop app if you are on Mac/Windows. `sudo apt install docker` should be sufficient on Linux. `brew install --cask docker` on MacOS, assuming brew is installed.
 2. Upload a .env file to root.
 3. Go to root. Run `docker compose up --build -d`. The `-d` flag runs it on headless mode, which disables logging into console. The `--build` flag is unnecessary unless anything was updated in the code.
 4. Client and Server will be available on http://localhost:3000 and http://localhost:8080, respectively.
