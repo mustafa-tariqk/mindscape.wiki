@@ -40,7 +40,7 @@ The program must run in this test for deployment to work. Always make sure this 
 3. Run the updated container with either `docker run client` or `docker run server`.
 
 # Set up server from scratch
-There are some known issues with dotenv if set up in this manner on Windows (Linux will work perfectly fine). It is highly recommended that you set up the server as detailed in `Make update to either container` instead.
+There are some known issues with dotenv if set up in this manner on Windows (Linux will work perfectly fine). It is highly recommended that you set up the server as detailed in [Make update to either container](https://github.com/mustafa-tariqk/mindscape/wiki/Installation#make-update-to-either-container-development) instead.
 1. Navigate to `/server`
 2. `pip install -r requirements.txt`
 3. Upload a .env file to the server directory.
