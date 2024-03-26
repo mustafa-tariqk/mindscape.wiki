@@ -2,6 +2,8 @@ Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
 # Limitations
 
+## Main Limitations
+
 ### LLM Based Analytics 💭
 
 The model used in our product can summarize a submission as generically, such as "The author talks about their experience with psychedelics". While simple, this comes with the issue that submission such as this are not very expressive or complex, leading to a lack of context. As our Rewards use this generalized data, this can sometimes cause generalized results. Additionally, the LLM is not perfect in it's understanding, and as such it may produce results which are incorrect or hard to understand.
