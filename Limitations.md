@@ -4,7 +4,7 @@ Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
 ### LLM Based Analytics
 
-The model used in our product can summarize a submission as generically, such as "The author talks about their experience with psychedelics". While simple, this comes with the issue that submission such as this are not very expressive or complex, leading to a lack of context.
+The model used in our product can summarize a submission as generically, such as "The author talks about their experience with psychedelics". While simple, this comes with the issue that submission such as this are not very expressive or complex, leading to a lack of context. As our Rewards use this generalized data, this can sometimes cause generalized results.
 
 ### Token Count per Submission
 
@@ -12,7 +12,7 @@ Continuing off of the above, there is also a limit to how many tokens we can use
 
 ### No Cookies
 
-It is important to note that our website does not utilize cookies.
+It is important to note that our website does not utilize cookies. The pipeline is one way through with no going backwards in steps for the user. Users log in, create a new chat, and when they submit it they are brought to the results screen.
 
 ### Randomized Rewards
 
@@ -31,10 +31,6 @@ While at first we did not want to implement a required login feature due to priv
 ### Chat Pipeline
 
 The chat pipeline, as previously mentioned, constitutes logging in, chatting with the bot, and then receiving your reward. This pipeline is intentional, as should someone simply try to force their way to the rewards screen, they will not be able to. This means that the only way through the pipeline is through creating a new chat after login in, with a new and specific chat ID. Security wise, this mean a great deal, as we can confirm that every submission is a single instance while not having to worry about partial submissions, multiple versions of the same submission, or people viewing other peoples rewards pages by mistake.
-
-### Administrative Roles and Measures
-
-As it stands, we have implemented roles for Administrators to both deal and manage the product provided. Users are required to be an Administrator in order to see and manage other administrators and users, as well as to make specific calls to protected functions inside the API.
 
 # Privacy and Feedback
 
