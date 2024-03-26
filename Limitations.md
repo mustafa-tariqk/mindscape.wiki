@@ -8,6 +8,9 @@ Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
 The model used in our product can summarize a submission as generically, such as "The author talks about their experience with psychedelics". While simple, this comes with the issue that submission such as this are not very expressive or complex, leading to a lack of context. As our Rewards use this generalized data, this can sometimes cause generalized results. Additionally, the LLM is not perfect in it's understanding, and as such it may produce results which are incorrect or hard to understand.
 
+## RAM Constraints 🐏
+The clustering process done to find similarities between submissions is currently very expensive. The process takes a large amount of RAM, and while not an issue at this point in time, but should the database get too large in scale, there will be speed concerns.
+
 ### Token Count per Submission 🥇
 
 Continuing off of the above, there is also a limit to how many tokens we can use within the model itself. In essence, what this means is that we are relying on the contributor to be concise and accurate with their messages. When parsing and handling data to send to an AI, the AI can only "remember" so much, and as such, very long all over the place submissions may find that the final parts of their submission are not brushed on when they get to the rewards section. Such a limit is dictated by many factors, such as model speed, hardware components, and technological advancement. At current, the number of tokens we have at our disposal should be more then enough for the average contribution.
