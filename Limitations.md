@@ -16,7 +16,7 @@ It is important to note that our website does not utilize cookies. The pipeline 
 
 ### Randomized Rewards
 
-When the backend Analytics and the frontend charts work together to generate rewards, there is a slight amount of randomness involved. There is randomness in the previously mentioned LLM interpretation, meaning that the same sentence in meaning but written differently will result in different values being returned. In terms of intentionally implemented randomness, the WordCloud is implemented in such a way that the words are randomly placed with random colors, within bounds. As such, if a users submission uses exclusively long and complex words (for example, they only copy paste the top 25 longest English words), not all the words may be visible inside of the WordCloud. While the WordCloud prioritizes trying to fit all the words, sometimes that is not possible, and it will then switch to trying to place all key words in a way that is visually pleasing instead.
+In terms of intentionally implemented randomness, the WordCloud is implemented in such a way that the words are randomly placed with random colors, within bounds. As such, if a users submission uses exclusively long and complex words (for example, they only copy paste the top 25 longest words in the English language), not all the words may be visible inside of the WordCloud.
 
 ### Notable Edge Cases
 
