@@ -22,7 +22,7 @@ In terms of intentionally implemented randomness, the WordCloud is implemented i
 
 While edge cases have been tested extensively, how we handle them could be seen as a limitation. Should a user make a chat with the AI and then instantly hit submit, or should they not put in enough information, the rewards page will simply not generate anything. This is intentional, as all rewards resources check to see if the available data is sufficient before calculation, but it could have been possible to have temporary data or a "not enough data" exception. In reality, virtually all submissions will have enough data to generate front end rewards from.
 
-# Security Measures
+## Security Measures
 
 ### Login Functionality 🤵
 
@@ -32,13 +32,13 @@ While at first we did not want to implement a required login feature due to priv
 
 The chat pipeline, as previously mentioned, constitutes logging in, chatting with the bot, and then receiving your reward. This pipeline is intentional, as should someone simply try to force their way to the rewards screen, they will not be able to. This means that the only way through the pipeline is through creating a new chat after login in, with a new and specific chat ID. Security wise, this mean a great deal, as we can confirm that every submission is a single instance while not having to worry about partial submissions, multiple versions of the same submission, or people viewing other peoples rewards pages by mistake.
 
-# Front End Specific Limitations
+## Front End Specific Limitations
 
 ### Text Field Handling 📱
 
 While a great deal of effort has gone into the text fields and their overflowing methods, it should be stated that there are some alternatives that could have been implemented. Mainly, the text field pertaining to the "send" box is a single line textbox that sans from the left to the send box. While it could have been possible to make the field scale to the size of the send box, issues arose with window scaling's and the textbox being usable.
 
-# Privacy and Feedback
+## Privacy and Feedback
 
 ### Previously Stated 🕒
 
