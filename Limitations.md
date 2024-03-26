@@ -1,7 +1,5 @@
 Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
-# Limitations
-
 ## Main Limitations
 
 ### LLM Based Analytics 💭
