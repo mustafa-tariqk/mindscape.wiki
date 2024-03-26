@@ -59,9 +59,9 @@
 The project follow the client-server architecture with hierarchical components.
 ### Server Architecture
 The server architecture follows the following component hierarchy, where a component can only interface with a component below it:
-* Low level components : **controller.utils.ai** (interfaces and provides an abstraction layer with the LLM). **controller.utils.database** (interfaces and provides an abstraction layer with the SQL database). **controller.utils.vstore** (interfaces and provides an abstraction layer with the langchain vectorstore). **models** (defines and provides SQL functionalities, partly abstracted by **controller.utils.database**).
-* Controllers: **controller.analytics** provides analytics functionalities.
-* API: **app** defines functionalities offered by the API layer that offers communications with the client.
+* Low level components : `controller.utils.ai` (interfaces and provides an abstraction layer with the LLM). `controller.utils.database` (interfaces and provides an abstraction layer with the SQL database). `controller.utils.vstore` (interfaces and provides an abstraction layer with the langchain vectorstore). `models` (defines and provides SQL functionalities, partly abstracted by `controller.utils.database`).
+* Controllers: `controller.analytics` provides analytics functionalities.
+* API: `app` defines functionalities offered by the API layer that offers communications with the client.
 
 ## **Database Seeding**
 
