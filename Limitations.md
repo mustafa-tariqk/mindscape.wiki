@@ -4,7 +4,7 @@ Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
 ### LLM Based Analytics 💭
 
-The model used in our product can summarize a submission as generically, such as "The author talks about their experience with psychedelics". While simple, this comes with the issue that submission such as this are not very expressive or complex, leading to a lack of context. As our Rewards use this generalized data, this can sometimes cause generalized results. Additionally, the LLM is not perfect in it's understanding, and as such it may produce results which are incorrect or hard to understand.
+The LLM is not perfect in it's understanding, and as such it may produce results which are incorrect or hard to understand. Since our rewards are generated from this generalized data, rewards have the potential to be formulaic/generalized.
 
 ## RAM Constraints 🐏
 The clustering process done to find similarities between submissions is currently very expensive. The process takes a large amount of RAM, and while not an issue at this point in time, but should the database get too large in scale, there will be speed concerns.
@@ -15,7 +15,7 @@ Continuing off of the above, there is also a limit to how many tokens we can use
 
 ### No Cookies 🍪
 
-It is important to note that our website does not utilize cookies. The pipeline is one way through with no going backwards in steps for the user. Users log in, create a new chat, and when they submit it they are brought to the results screen.
+We use session tokens (A.K.A cookies) for authentication purposes, however it's worth noting that cookies are slowly being deprecated by many of the popular chromium browsers, and another method of authentication will have to be used/looked into in the future.
 
 ### Randomized Reward 📊
 
@@ -33,7 +33,7 @@ While at first we did not want to implement a required login feature due to priv
 
 ### Chat Pipeline 🛢
 
-The chat pipeline, as previously mentioned, constitutes logging in, chatting with the bot, and then receiving your reward. This pipeline is intentional, as should someone simply try to force their way to the rewards screen, they will not be able to. This means that the only way through the pipeline is through creating a new chat after login in, with a new and specific chat ID. Security wise, this mean a great deal, as we can confirm that every submission is a single instance while not having to worry about partial submissions, multiple versions of the same submission, or people viewing other peoples rewards pages by mistake.
+The chat pipeline, as previously mentioned, constitutes logging in, chatting with the bot, and then receiving your reward. This pipeline is intentional, as should someone simply try to force their way to the rewards screen, they will not be able to. This means that the only way through the pipeline is through creating a new chat after login in, with a new and specific chat ID.
 
 ## Front End Specific Limitations
 
