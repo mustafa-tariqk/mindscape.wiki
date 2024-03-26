@@ -6,7 +6,7 @@ Main Author: [Connor Killingbeck](https://github.com/ComeOnConMan)
 
 The LLM is not perfect in it's understanding, and as such it may produce results which are incorrect or hard to understand. Since our rewards are generated from this generalized data, rewards have the potential to be formulaic/generalized.
 
-## RAM Constraints 🐏
+### RAM Constraints 🐏
 The clustering process done to find similarities between submissions is currently very expensive. The process takes a large amount of RAM, and while not an issue at this point in time, but should the database get too large in scale, there will be speed concerns.
 
 ### Token Count per Submission 🥇
