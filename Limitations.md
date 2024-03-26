@@ -15,7 +15,7 @@ Continuing off of the above, there is also a limit to how many tokens we can use
 
 ### No Cookies 🍪
 
-We use session tokens (A.K.A cookies) for authentication purposes, however it's worth noting that cookies are slowly being deprecated by many of the popular chromium browsers, and another method of authentication will have to be used/looked into in the future.
+We use session tokens (A.K.A cookies) for authentication purposes exclusively, causing data that is entered inside the chat to be lost should the page crash or be forcibly refreshed. Additionally, it's worth noting that cookies are slowly being deprecated by many of the popular chromium browsers, and another method of authentication will have to be used/looked into in the future.
 
 ### Randomized Reward 📊
 
