@@ -10,7 +10,7 @@
 ## **Development Practices**
 
 * **Always Use Pull Requests:** Direct pushes to `main` bypass safeguards. Create PRs for collaborative review and integrated testing.
-* **Follow the checklist:** When submitting a PR, the submitters and the reviewers must follow and complete their respective checklist provided in `.github/pull_request_template.md`.
+* **Follow the Checklist:** When submitting a PR, the submitters and the reviewers must follow and complete their respective checklist provided in `.github/pull_request_template.md`.
 * **Ensure All Tests Pass:** Do not merge PRs with failing tests. Strive to deliver production-ready, bug-free code. Tests can be located for the server in `server/tests`. For frontend we do not have a testing pipeline. So just run the frontend and ensure that it looks how you'd like.
 
 ## **Production Troubleshooting**
