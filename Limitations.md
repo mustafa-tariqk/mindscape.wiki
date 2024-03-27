@@ -25,6 +25,12 @@ In terms of intentionally implemented randomness, the WordCloud is implemented i
 
 While edge cases have been tested extensively, how we handle them could be seen as a limitation. Should a user make a chat with the AI and then instantly hit submit, or should they not put in enough information, the rewards page will simply not generate anything. This is intentional, as all rewards resources check to see if the available data is sufficient before calculation, but it could have been possible to have temporary data or a "not enough data" exception. In reality, virtually all submissions will have enough data to generate front end rewards from.
 
+### Multi-Language Support 🗣
+
+At present, multi-language support does not apply fully to the clustering algorithm. Both embeddings and LLM's themselves are Language Model specific, causing the same embedding but in different languages to not be equivalent. Usually, the semantics of embeddings are completely different between LLM's, causing clustering to not be able to be done on them.
+
+More on this issue specifically and how to maintain it can be found here: https://github.com/mustafa-tariqk/mindscape/wiki/Maintenance#multi-language-support
+
 ## Security Measures
 
 ### Login Functionality 🤵
