@@ -91,7 +91,7 @@ The server architecture follows the following component hierarchy, where a compo
 
 ## **Experience Clustering**
 * **Infrastructure:** New messages are assign a classification based on similar submissions. Substance information is not taken into account for research purposes, although such an information is still stored alongside the classification. If a new submission does not fit known clusters, a new clusters will be created.
-* **Method:** Restarting the server will automatically trigger the clustering process. This is recommended every now and then to ensure that the clusters are up to date with new data.
+* **Method:** Set up a cron job to update the experience clusters and reclusters the submissions based on the new clusters. This is recommended every now and then to ensure that the clusters are up to date with new data.
 * **Customization:** 
-1. Modifying the k value as instructed in `server/app.py`
-1. Modifying the number of clusters
+1. Modifying the k value as instructed in `server/app.py`. This changes the number of clusters
+2. Modifying the `SIMILARITY_THRESHOLD` constant in `server/app.py`. A lower value makes it easier for new clusters to be formed with new submission.
