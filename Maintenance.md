@@ -73,6 +73,7 @@ The server architecture follows the following component hierarchy, where a compo
 
 * **Infrastructure:** Supports multiple languages with appropriate models and word frequency data. 
 * **Requirements:**
+   * An LLM that supports the language. **Note** Clustering will only work if submissions are translated to English. Alternatively, you can decide upon a common clustering language and an embedder for that language, and provide an additional module that give summarization in the common language within the chat submission pipeline located in `controllers.utils.ai.summarize_submission()`
    * Word frequency CSV (see example: [https://www.kaggle.com/datasets/rtatman/english-word-frequency/](https://www.kaggle.com/datasets/rtatman/english-word-frequency/))
    * Seed language and dataset in `models.create_app()`. Use the language name format used by NLTK as the id (simply lowercase language names like 'english' or 'dutch'). Ensure the language used is supported by NLTK's tokenizer and stopwords corpus (most common languages would be supported automatically).
 * **NLTK Gaps:** Implement custom tokenizers and stop word lists as needed.
