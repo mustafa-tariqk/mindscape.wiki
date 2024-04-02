@@ -37,19 +37,23 @@ Contributors are users who share their experiences and provide valuable data for
 Researchers access submitted data to conduct studies and analyze trends.
 
 ### **Accessing Data**
+1. **Login:**
+   - Navigate to the Neuma Mindscape landing page.
+   - Click on the `Login` button and sign in using your Google account.
+   - Click on the `Admin/Researcher Window` button to access the Admin Page.
 
-1. **User Experience Data:**
+2. **User Experience Data:**
    - Review the `Word Cloud` to understand common terms and experiences.
    - Analyze the `Experience Similarity` wheel to gauge overall user experience trends.
 
-2. **Detailed Experience Reports:**
+3. **Detailed Experience Reports:**
    - Access individual experience reports by clicking on entries within the `Contributor Info` section.
    - Use the demographic and psilocybin usage data for more nuanced research.
 
 **For Administrators**
 ----------------------
 
-Administrators have the ability to manage user permissions, view flagged users, and take action on chat records.
+Administrators have the ability to manage user permissions, view flagged users, and take action on chat records. They will login similarly to Administrators.
 
 ### **Managing Users**
 
