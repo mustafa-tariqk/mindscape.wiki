@@ -15,15 +15,14 @@ Contributors are users who share their experiences and provide valuable data for
 1. **Login:**
    - Navigate to the Neuma Mindscape landing page.
    - Click on the `Login` button and sign in using your Google account.
-<img width="800" alt="Screenshot 2024-04-01 at 6 45 56 AM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/7a293b6b-33a9-47cd-bedd-5c8be9ae7144">
+![image](assets/318613465-7a293b6b-33a9-47cd-bedd-5c8be9ae7144.png)
 
 
 2. **Chatting With Bot:**
    - Once logged in, you'll see an input to enter your experience.
    - Converse with the Bot until you feel like your experience has been thoroughly described.
    - Hit the `Submit Conversation` button once you feel like you're done.
-<img width="800" alt="Screenshot 2024-04-01 at 6 54 57 AM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/4b925a0e-3ffb-40d9-b143-fba353c8a003">
-
+![image](assets/318613788-4b925a0e-3ffb-40d9-b143-fba353c8a003.png)
 
 3. **Word Cloud:**
    - After submission, your contributed words will appear in the `Word Cloud` which visually represents common experiences among users.
@@ -31,7 +30,7 @@ Contributors are users who share their experiences and provide valuable data for
 4. **Experience Similarity Wheel:**
    - Check the `Experience Similarity` wheel to see how your experience compares with others in terms of positivity and similarity.
 
-<img width="800" alt="Screenshot 2024-04-01 at 6 49 50 AM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/183c9ea7-71c7-4c47-b570-0d991637f78e">
+![image](assets/318614089-183c9ea7-71c7-4c47-b570-0d991637f78e.png)
 
 5. **Submitting Feedback:**
    - Click the `Submit Feedback` button to send your experience data for analysis.
@@ -46,14 +45,16 @@ Researchers access submitted data to conduct studies and analyze trends.
    - Navigate to the Neuma Mindscape landing page.
    - Click on the `Login` button and sign in using your Google account.
    - Click on the `Admin/Researcher Window` button to access the Admin/Researcher Page.
-<img width="800" alt="Screenshot 2024-04-01 at 9 51 07 PM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/5a2a1451-d155-4050-a19b-8308b6092953">
+
+![image](assets/318614834-5a2a1451-d155-4050-a19b-8308b6092953.png)
 
 
 ### **Downloading Chat Records ⬇️**
 
 1. **Accessing Download Feature:**
    - On the administrative dashboard, locate the `Download Chats` button.
-<img width="400" alt="Screenshot 2024-04-01 at 9 52 26 PM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/5b79d442-749b-40b6-969f-ccb7998db6b9">
+
+![image](assets/318615030-5b79d442-749b-40b6-969f-ccb7998db6b9.png)
 
 
 2. **Initiating Download:**
@@ -63,8 +64,8 @@ Researchers access submitted data to conduct studies and analyze trends.
 3. **Hiding Download Button (Optional):**
    - If you wish to prevent further downloads or simply clean up the dashboard, click the `Hide Download Button`.
    - To bring back the download option, there may be an option or a setting within the admin panel to re-enable the `Download Chats` feature.
-<img width="400" alt="Screenshot 2024-04-01 at 9 47 26 PM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/ab324f7b-98c1-4001-999a-7e51da5da0c1">
 
+![image](assets/318614484-ab324f7b-98c1-4001-999a-7e51da5da0c1.png)
 
 **For Administrators 🧑🏻‍💻**
 ----------------------
@@ -85,7 +86,8 @@ Administrators can manage user permissions, view flagged users, and take action 
    - Click on `Show Change Permission Form` to load the user role modification interface.
    - Enter the `User Email` and select the new `Role` from the dropdown menu.
    - Click `Change Permission` to update the user's role.
-<img width="400" alt="Screenshot 2024-04-01 at 9 48 03 PM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/d519a155-a827-4b43-89dd-354ec940544c">
+
+![image](assets/318614513-d519a155-a827-4b43-89dd-354ec940544c.png)
 
 ### **Chat Management**
 
@@ -93,7 +95,8 @@ Administrators can manage user permissions, view flagged users, and take action 
    - Click on `Show Chat Action Form` to bring up the chat management interface.
    - Enter the `Chat ID` for the record you wish to manage.
    - Select the desired `Action` (e.g., Delete) and click the corresponding button to execute it.
-<img width="400" alt="Screenshot 2024-04-01 at 9 47 53 PM" src="https://github.com/mustafa-tariqk/mindscape/assets/65189418/033b28fe-0c61-439b-8cf0-934e5e0a938e">
+
+![image](assets/318614598-033b28fe-0c61-439b-8cf0-934e5e0a938e.png)
 
 
 ### **Downloading Chat Records ⬇️**
