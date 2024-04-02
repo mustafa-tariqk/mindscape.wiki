@@ -1,7 +1,5 @@
 Main Author: [Muhammad Ibrahim](https://github.com/IbDaGib)
 
-Your writing on how to navigate the platform and do different things through the frontend. Include screenshots to make things clear.
-
 **Neuma Platform Manual 📔**
 =========================
 
