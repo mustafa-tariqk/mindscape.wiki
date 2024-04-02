@@ -40,15 +40,20 @@ Researchers access submitted data to conduct studies and analyze trends.
 1. **Login:**
    - Navigate to the Neuma Mindscape landing page.
    - Click on the `Login` button and sign in using your Google account.
-   - Click on the `Admin/Researcher Window` button to access the Admin Page.
+   - Click on the `Admin/Researcher Window` button to access the Admin/Researcher Page.
 
-2. **User Experience Data:**
-   - Review the `Word Cloud` to understand common terms and experiences.
-   - Analyze the `Experience Similarity` wheel to gauge overall user experience trends.
+### **Downloading Chat Records**
 
-3. **Detailed Experience Reports:**
-   - Access individual experience reports by clicking on entries within the `Contributor Info` section.
-   - Use the demographic and psilocybin usage data for more nuanced research.
+1. **Accessing Download Feature:**
+   - On the administrative dashboard, locate the `Download Chats` button.
+
+2. **Initiating Download:**
+   - Click the `Download Chats` button to begin the download process.
+   - Depending on the browser settings, you may be prompted to choose a download location or the file will automatically download to your default downloads folder.
+
+3. **Hiding Download Button (Optional):**
+   - If you wish to prevent further downloads or simply clean up the dashboard, click the `Hide Download Button`.
+   - To bring back the download option, there may be an option or a setting within the admin panel to re-enable the `Download Chats` feature.
 
 **For Administrators**
 ----------------------
