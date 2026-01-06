@@ -1,7 +1,5 @@
 Welcome to the mindscape wiki!
 
-This entire project was a creation for CISC498. Below is the first description we were given for the project:
-
 ## Psychedelic Storytelling: Making Meaning from Data for Social Wellness
 
 Customer: [Neuma, the Centre for Social Wellness](https://neumacentre.com/) (primary contact: [Cory Firth](mailto:coryfirth@gmail.com))
